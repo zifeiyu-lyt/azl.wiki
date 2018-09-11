@@ -29,12 +29,12 @@ isSuccess|boolean|是否成功
 **Response-example:**
 ```
 {
-	"code":895,
+	"code":462,
 	"message":"success",
 	"data":{
-		"money":"8sh1dn"
+		"money":"lf9y0c"
 	},
-	"totalNum":871,
+	"totalNum":25,
 	"isSuccess":true
 }
 ```
@@ -77,23 +77,23 @@ isSuccess|boolean|是否成功
 **Response-example:**
 ```
 {
-	"code":888,
+	"code":955,
 	"message":"success",
 	"data":{
-		"id":291,
+		"id":252,
 		"userInfo":{
-			"userName":"胤祥.李",
-			"headPhoto":"eabrp2",
-			"sex":162,
-			"age":61,
-			"mobile":"15786695835",
-			"sexDesc":"2v868p"
+			"userName":"浩.白",
+			"headPhoto":"4kvg44",
+			"sex":449,
+			"age":16,
+			"mobile":"17766843614",
+			"sexDesc":"x39zwe"
 		},
-		"money":"cy1iy4",
-		"remark":"jr7t6f",
-		"createAt":"8dlkfj"
+		"money":"vde94k",
+		"remark":"uh1a1y",
+		"createAt":"mj2m8w"
 	},
-	"totalNum":453,
+	"totalNum":620,
 	"isSuccess":true
 }
 ```
@@ -132,12 +132,12 @@ isSuccess|boolean|是否成功
 **Response-example:**
 ```
 {
-	"code":196,
+	"code":649,
 	"message":"success",
 	"data":{
 		
 	},
-	"totalNum":416,
+	"totalNum":902,
 	"isSuccess":true
 }
 ```
@@ -176,12 +176,12 @@ isSuccess|boolean|是否成功
 **Response-example:**
 ```
 {
-	"code":636,
+	"code":891,
 	"message":"success",
 	"data":{
 		
 	},
-	"totalNum":755,
+	"totalNum":336,
 	"isSuccess":true
 }
 ```
@@ -207,7 +207,7 @@ areaPid|int|区域父id|true
 **Request-example:**
 ```
 {
-	"areaPid":872
+	"areaPid":840
 }
 ```
 **Response-fields:**
@@ -226,15 +226,15 @@ isSuccess|boolean|是否成功
 **Response-example:**
 ```
 {
-	"code":81,
+	"code":619,
 	"message":"success",
 	"data":[
 		{
-			"id":622,
-			"areaName":"胤祥.李"
+			"id":814,
+			"areaName":"浩.白"
 		}
 	],
-	"totalNum":211,
+	"totalNum":463,
 	"isSuccess":true
 }
 ```
@@ -272,16 +272,16 @@ isSuccess|boolean|是否成功
 **Response-example:**
 ```
 {
-	"code":49,
+	"code":383,
 	"message":"success",
 	"data":[
 		{
-			"id":180,
-			"bankName":"胤祥.李",
-			"cardNo":"lwlhrx"
+			"id":389,
+			"bankName":"浩.白",
+			"cardNo":"km4q27"
 		}
 	],
-	"totalNum":939,
+	"totalNum":439,
 	"isSuccess":true
 }
 ```
@@ -308,11 +308,11 @@ establishBankName|string|开户行|true
 **Request-example:**
 ```
 {
-	"id":959,
-	"name":"胤祥.李",
-	"cardNo":"utuj3r",
-	"bankName":"胤祥.李",
-	"establishBankName":"胤祥.李"
+	"id":899,
+	"name":"浩.白",
+	"cardNo":"8n9wwb",
+	"bankName":"浩.白",
+	"establishBankName":"浩.白"
 }
 ```
 **Response-fields:**
@@ -329,12 +329,12 @@ isSuccess|boolean|是否成功
 **Response-example:**
 ```
 {
-	"code":351,
+	"code":245,
 	"message":"success",
 	"data":{
 		
 	},
-	"totalNum":92,
+	"totalNum":604,
 	"isSuccess":true
 }
 ```
@@ -361,11 +361,11 @@ establishBankName|string|开户行|true
 **Request-example:**
 ```
 {
-	"id":515,
-	"name":"胤祥.李",
-	"cardNo":"k1dkpj",
-	"bankName":"胤祥.李",
-	"establishBankName":"胤祥.李"
+	"id":154,
+	"name":"浩.白",
+	"cardNo":"n0i0tt",
+	"bankName":"浩.白",
+	"establishBankName":"浩.白"
 }
 ```
 **Response-fields:**
@@ -382,12 +382,12 @@ isSuccess|boolean|是否成功
 **Response-example:**
 ```
 {
-	"code":120,
+	"code":98,
 	"message":"success",
 	"data":{
 		
 	},
-	"totalNum":444,
+	"totalNum":809,
 	"isSuccess":true
 }
 ```
@@ -414,11 +414,11 @@ establishBankName|string|开户行|true
 **Request-example:**
 ```
 {
-	"id":345,
-	"name":"胤祥.李",
-	"cardNo":"cc9cxy",
-	"bankName":"胤祥.李",
-	"establishBankName":"胤祥.李"
+	"id":893,
+	"name":"浩.白",
+	"cardNo":"mzop3y",
+	"bankName":"浩.白",
+	"establishBankName":"浩.白"
 }
 ```
 **Response-fields:**
@@ -435,12 +435,12 @@ isSuccess|boolean|是否成功
 **Response-example:**
 ```
 {
-	"code":266,
+	"code":467,
 	"message":"success",
 	"data":{
 		
 	},
-	"totalNum":510,
+	"totalNum":225,
 	"isSuccess":true
 }
 ```
@@ -466,7 +466,7 @@ type|int|类型 1:首页轮播，2：用户轮播|true
 **Request-example:**
 ```
 {
-	"type":889
+	"type":399
 }
 ```
 **Response-fields:**
@@ -489,19 +489,19 @@ isSuccess|boolean|是否成功
 **Response-example:**
 ```
 {
-	"code":938,
+	"code":245,
 	"message":"success",
 	"data":[
 		{
-			"id":804,
-			"content":"qdz7zb",
-			"linkUrl":"www.xn---xn--btv-929mx08m.io",
-			"desc":"bsuhcb",
-			"imageUrl":"www.xn---xn--btv-929mx08m.io",
-			"type":992
+			"id":360,
+			"content":"5e9heq",
+			"linkUrl":"www.xn---xn--uf4a-pv4qs17d.org",
+			"desc":"aqmbpb",
+			"imageUrl":"www.xn---xn--uf4a-pv4qs17d.org",
+			"type":28
 		}
 	],
-	"totalNum":187,
+	"totalNum":174,
 	"isSuccess":true
 }
 ```
@@ -540,15 +540,15 @@ isSuccess|boolean|是否成功
 **Response-example:**
 ```
 {
-	"code":485,
+	"code":401,
 	"message":"success",
 	"data":{
-		"basicRate":"luy6lg",
-		"additionalRate":"e7z0ir",
-		"basicTime":307,
-		"additionalTime":335
+		"basicRate":"1v2t1r",
+		"additionalRate":"rup1la",
+		"basicTime":285,
+		"additionalTime":587
 	},
-	"totalNum":211,
+	"totalNum":198,
 	"isSuccess":true
 }
 ```
@@ -572,8 +572,8 @@ additionalRate|string|追加费率|true
 **Request-example:**
 ```
 {
-	"basicRate":"2xg8bc",
-	"additionalRate":"w65nj5"
+	"basicRate":"1pjsjo",
+	"additionalRate":"x1eowk"
 }
 ```
 **Response-fields:**
@@ -590,12 +590,12 @@ isSuccess|boolean|是否成功
 **Response-example:**
 ```
 {
-	"code":672,
+	"code":53,
 	"message":"success",
 	"data":{
 		
 	},
-	"totalNum":763,
+	"totalNum":698,
 	"isSuccess":true
 }
 ```
@@ -624,10 +624,10 @@ hospitalDepartPid|int|医院科室父id|true
 **Request-example:**
 ```
 {
-	"pageNum":521,
-	"pageSize":353,
-	"hot":743,
-	"hospitalDepartPid":27
+	"pageNum":790,
+	"pageSize":541,
+	"hot":53,
+	"hospitalDepartPid":605
 }
 ```
 **Response-fields:**
@@ -646,15 +646,15 @@ isSuccess|boolean|是否成功
 **Response-example:**
 ```
 {
-	"code":649,
+	"code":29,
 	"message":"success",
 	"data":[
 		{
-			"id":916,
-			"departName":"胤祥.李"
+			"id":788,
+			"departName":"浩.白"
 		}
 	],
-	"totalNum":137,
+	"totalNum":359,
 	"isSuccess":true
 }
 ```
@@ -680,10 +680,10 @@ keyWord|string|关键字|false
 **Request-example:**
 ```
 {
-	"pageNum":860,
-	"pageSize":211,
-	"cityId":989,
-	"keyWord":"uwk6e1"
+	"pageNum":364,
+	"pageSize":117,
+	"cityId":613,
+	"keyWord":"o4xfvl"
 }
 ```
 **Response-fields:**
@@ -703,16 +703,16 @@ isSuccess|boolean|是否成功
 **Response-example:**
 ```
 {
-	"code":504,
+	"code":229,
 	"message":"success",
 	"data":[
 		{
-			"id":219,
-			"name":"胤祥.李",
-			"levelName":"胤祥.李"
+			"id":179,
+			"name":"浩.白",
+			"levelName":"浩.白"
 		}
 	],
-	"totalNum":423,
+	"totalNum":263,
 	"isSuccess":true
 }
 ```
@@ -747,13 +747,13 @@ isSuccess|boolean|是否成功
 **Response-example:**
 ```
 {
-	"code":152,
+	"code":457,
 	"message":"success",
 	"data":{
-		"relativePath":"grmprz",
-		"absolutePath":"35zank"
+		"relativePath":"37r8yt",
+		"absolutePath":"ltnks7"
 	},
-	"totalNum":381,
+	"totalNum":186,
 	"isSuccess":true
 }
 ```
@@ -791,16 +791,16 @@ isSuccess|boolean|是否成功
 **Response-example:**
 ```
 {
-	"code":911,
+	"code":86,
 	"message":"success",
 	"data":[
 		{
-			"id":245,
-			"msg":"oroh4u",
-			"status":495
+			"id":945,
+			"msg":"an5iuy",
+			"status":433
 		}
 	],
-	"totalNum":405,
+	"totalNum":62,
 	"isSuccess":true
 }
 ```
@@ -823,7 +823,7 @@ messageId|int|消息id|true
 **Request-example:**
 ```
 {
-	"messageId":533
+	"messageId":879
 }
 ```
 **Response-fields:**
@@ -840,12 +840,12 @@ isSuccess|boolean|是否成功
 **Response-example:**
 ```
 {
-	"code":706,
+	"code":191,
 	"message":"success",
 	"data":{
 		
 	},
-	"totalNum":675,
+	"totalNum":431,
 	"isSuccess":true
 }
 ```
@@ -873,9 +873,9 @@ keyWord|string|姓名/手机号|false
 **Request-example:**
 ```
 {
-	"status":116,
-	"orderId":911,
-	"keyWord":"tmjdgt"
+	"status":319,
+	"orderId":529,
+	"keyWord":"p6ywr3"
 }
 ```
 **Response-fields:**
@@ -927,54 +927,54 @@ isSuccess|boolean|是否成功
 **Response-example:**
 ```
 {
-	"code":469,
+	"code":927,
 	"message":"success",
 	"data":[
 		{
-			"status":760,
-			"statusDesc":"vbbtgj",
-			"doctorSchedulesRegion":"bw5v5n",
-			"queueNo":"6wzt73",
-			"disease":"pxoy83",
-			"suggest":"49mkz7",
-			"orderStartTime":"2018-09-11 10:30:53",
-			"orderEndTime":"2018-09-11 10:30:53",
-			"orderConsumeTime":"2018-09-11 10:30:53",
-			"totalFee":"7fh17b",
-			"finishDesc":"ohnyib",
-			"waitNum":93,
+			"status":292,
+			"statusDesc":"woqrk6",
+			"doctorSchedulesRegion":"gd6hvl",
+			"queueNo":"dw62oi",
+			"disease":"88g8om",
+			"suggest":"cltkk5",
+			"orderStartTime":"2018-09-11 15:59:45",
+			"orderEndTime":"2018-09-11 15:59:45",
+			"orderConsumeTime":"2018-09-11 15:59:45",
+			"totalFee":"t1jfuc",
+			"finishDesc":"zyvauf",
+			"waitNum":48,
 			"orderComment":{
-				"id":71,
-				"comment":"ctxv3p",
-				"score":11.90,
-				"date":"pqn0oo",
-				"commentator":"0iylts"
+				"id":984,
+				"comment":"lx6x2y",
+				"score":76.20,
+				"date":"7awdz3",
+				"commentator":"xm2kvl"
 			},
 			"orderConditionImgList":[
 				{
-					"conditionImgUrl":"www.xn---xn--btv-929mx08m.io"
+					"conditionImgUrl":"www.xn---xn--uf4a-pv4qs17d.org"
 				}
 			],
 			"sickInfo":{
-				"userName":"胤祥.李",
-				"headPhoto":"9cukfs",
-				"sex":577,
-				"age":61,
-				"mobile":"15786695835",
-				"sexDesc":"v6u1uh"
+				"userName":"浩.白",
+				"headPhoto":"8io27w",
+				"sex":699,
+				"age":16,
+				"mobile":"17766843614",
+				"sexDesc":"dk24zd"
 			},
 			"doctorInfo":{
-				"userName":"胤祥.李",
-				"headPhoto":"cgkfcz",
-				"sex":842,
-				"age":61,
-				"mobile":"15786695835",
-				"sexDesc":"e9wj9l"
+				"userName":"浩.白",
+				"headPhoto":"yrg289",
+				"sex":370,
+				"age":16,
+				"mobile":"17766843614",
+				"sexDesc":"299oub"
 			},
-			"doctorAbsentTips":"r4be2d"
+			"doctorAbsentTips":"js44n7"
 		}
 	],
-	"totalNum":633,
+	"totalNum":848,
 	"isSuccess":true
 }
 ```
@@ -999,9 +999,9 @@ keyWord|string|姓名/手机号|false
 **Request-example:**
 ```
 {
-	"status":36,
-	"orderId":73,
-	"keyWord":"jj7q2x"
+	"status":934,
+	"orderId":55,
+	"keyWord":"vawn6h"
 }
 ```
 **Response-fields:**
@@ -1053,52 +1053,52 @@ isSuccess|boolean|是否成功
 **Response-example:**
 ```
 {
-	"code":415,
+	"code":223,
 	"message":"success",
 	"data":{
-		"status":413,
-		"statusDesc":"j2t02j",
-		"doctorSchedulesRegion":"isjrey",
-		"queueNo":"mjm5ox",
-		"disease":"r9lyqg",
-		"suggest":"wuj9ey",
-		"orderStartTime":"2018-09-11 10:30:53",
-		"orderEndTime":"2018-09-11 10:30:53",
-		"orderConsumeTime":"2018-09-11 10:30:53",
-		"totalFee":"7xzq3g",
-		"finishDesc":"a39109",
-		"waitNum":268,
+		"status":316,
+		"statusDesc":"m06oa3",
+		"doctorSchedulesRegion":"0zp14f",
+		"queueNo":"4yq600",
+		"disease":"59y5ag",
+		"suggest":"s2ar1o",
+		"orderStartTime":"2018-09-11 15:59:45",
+		"orderEndTime":"2018-09-11 15:59:45",
+		"orderConsumeTime":"2018-09-11 15:59:45",
+		"totalFee":"tw9ddg",
+		"finishDesc":"zupt88",
+		"waitNum":733,
 		"orderComment":{
-			"id":52,
-			"comment":"s19oe0",
-			"score":54.15,
-			"date":"27lskn",
-			"commentator":"w7vvsb"
+			"id":272,
+			"comment":"0uszn4",
+			"score":21.32,
+			"date":"bdfias",
+			"commentator":"3asqp5"
 		},
 		"orderConditionImgList":[
 			{
-				"conditionImgUrl":"www.xn---xn--btv-929mx08m.io"
+				"conditionImgUrl":"www.xn---xn--uf4a-pv4qs17d.org"
 			}
 		],
 		"sickInfo":{
-			"userName":"胤祥.李",
-			"headPhoto":"7ib1gv",
-			"sex":362,
-			"age":61,
-			"mobile":"15786695835",
-			"sexDesc":"own4bl"
+			"userName":"浩.白",
+			"headPhoto":"51cxgg",
+			"sex":406,
+			"age":16,
+			"mobile":"17766843614",
+			"sexDesc":"c06u7p"
 		},
 		"doctorInfo":{
-			"userName":"胤祥.李",
-			"headPhoto":"0tu5k4",
-			"sex":750,
-			"age":61,
-			"mobile":"15786695835",
-			"sexDesc":"6elba7"
+			"userName":"浩.白",
+			"headPhoto":"qox69i",
+			"sex":829,
+			"age":16,
+			"mobile":"17766843614",
+			"sexDesc":"1f8bzr"
 		},
-		"doctorAbsentTips":"dkgucx"
+		"doctorAbsentTips":"a8c9va"
 	},
-	"totalNum":804,
+	"totalNum":93,
 	"isSuccess":true
 }
 ```
@@ -1122,8 +1122,8 @@ cancelReson|string|取消理由|true
 **Request-example:**
 ```
 {
-	"orderId":282,
-	"cancelReson":"9iw6jc"
+	"orderId":853,
+	"cancelReson":"dd8mkz"
 }
 ```
 **Response-fields:**
@@ -1140,12 +1140,12 @@ isSuccess|boolean|是否成功
 **Response-example:**
 ```
 {
-	"code":371,
+	"code":825,
 	"message":"success",
 	"data":{
 		
 	},
-	"totalNum":999,
+	"totalNum":762,
 	"isSuccess":true
 }
 ```
@@ -1171,10 +1171,10 @@ duration|int|时长（单位：分钟）|false
 **Request-example:**
 ```
 {
-	"orderId":211,
-	"suggest":"ykg66t",
-	"action":152,
-	"duration":234
+	"orderId":391,
+	"suggest":"gambl7",
+	"action":576,
+	"duration":333
 }
 ```
 **Response-fields:**
@@ -1191,12 +1191,12 @@ isSuccess|boolean|是否成功
 **Response-example:**
 ```
 {
-	"code":985,
+	"code":409,
 	"message":"success",
 	"data":{
 		
 	},
-	"totalNum":909,
+	"totalNum":650,
 	"isSuccess":true
 }
 ```
@@ -1221,9 +1221,9 @@ keyWord|string|姓名/手机号|false
 **Request-example:**
 ```
 {
-	"status":321,
-	"orderId":442,
-	"keyWord":"o35rmf"
+	"status":492,
+	"orderId":539,
+	"keyWord":"5wl7ur"
 }
 ```
 **Response-fields:**
@@ -1240,10 +1240,10 @@ isSuccess|boolean|是否成功
 **Response-example:**
 ```
 {
-	"code":302,
+	"code":777,
 	"message":"success",
-	"data":41,
-	"totalNum":294,
+	"data":378,
+	"totalNum":920,
 	"isSuccess":true
 }
 ```
@@ -1267,8 +1267,8 @@ action|int|执行动作（1：开始视频问诊 2：结束视频问诊）|true
 **Request-example:**
 ```
 {
-	"orderId":726,
-	"action":44
+	"orderId":443,
+	"action":519
 }
 ```
 **Response-fields:**
@@ -1285,12 +1285,12 @@ isSuccess|boolean|是否成功
 **Response-example:**
 ```
 {
-	"code":934,
+	"code":568,
 	"message":"success",
 	"data":{
 		
 	},
-	"totalNum":361,
+	"totalNum":532,
 	"isSuccess":true
 }
 ```
@@ -1316,10 +1316,10 @@ orderId|int|订单id|false
 **Request-example:**
 ```
 {
-	"pageNum":500,
-	"pageSize":359,
-	"userId":652,
-	"orderId":863
+	"pageNum":77,
+	"pageSize":334,
+	"userId":132,
+	"orderId":837
 }
 ```
 **Response-fields:**
@@ -1341,18 +1341,18 @@ isSuccess|boolean|是否成功
 **Response-example:**
 ```
 {
-	"code":117,
+	"code":357,
 	"message":"success",
 	"data":[
 		{
-			"id":837,
-			"comment":"9zm59n",
-			"score":79.30,
-			"date":"o4zh0d",
-			"commentator":"ypya6c"
+			"id":740,
+			"comment":"dusr1j",
+			"score":88.18,
+			"date":"ga5baz",
+			"commentator":"wcea08"
 		}
 	],
-	"totalNum":275,
+	"totalNum":501,
 	"isSuccess":true
 }
 ```
@@ -1376,8 +1376,8 @@ payType|int|支付类型:1; 微信支付;2; 阿里支付;3:余额支付|true
 **Request-example:**
 ```
 {
-	"orderId":124,
-	"payType":564
+	"orderId":611,
+	"payType":82
 }
 ```
 **Response-fields:**
@@ -1394,12 +1394,12 @@ isSuccess|boolean|是否成功
 **Response-example:**
 ```
 {
-	"code":674,
+	"code":755,
 	"message":"success",
 	"data":{
 		
 	},
-	"totalNum":151,
+	"totalNum":879,
 	"isSuccess":true
 }
 ```
@@ -1425,11 +1425,11 @@ orderConditionImgList|array|病情照片列表|true
 **Request-example:**
 ```
 {
-	"orderId":152,
-	"disease":"pcxzhe",
+	"orderId":729,
+	"disease":"a06juo",
 	"orderConditionImgList":[
 		{
-			"conditionImgUrl":"www.xn---xn--btv-929mx08m.io"
+			"conditionImgUrl":"www.xn---xn--uf4a-pv4qs17d.org"
 		}
 	]
 }
@@ -1448,12 +1448,12 @@ isSuccess|boolean|是否成功
 **Response-example:**
 ```
 {
-	"code":14,
+	"code":370,
 	"message":"success",
 	"data":{
 		
 	},
-	"totalNum":859,
+	"totalNum":879,
 	"isSuccess":true
 }
 ```
@@ -1496,24 +1496,24 @@ isSuccess|boolean|是否成功
 **Response-example:**
 ```
 {
-	"code":898,
+	"code":712,
 	"message":"success",
 	"data":[
 		{
-			"date":"es7miv",
+			"date":"jd2mon",
 			"scheduleList":[
 				{
-					"id":550,
-					"startTime":"2018-09-11 10:30:53",
-					"endTime":"2018-09-11 10:30:53",
-					"timeType":577,
-					"num":40,
+					"id":748,
+					"startTime":"2018-09-11 15:59:45",
+					"endTime":"2018-09-11 15:59:45",
+					"timeType":941,
+					"num":654,
 					"hasBespeak":true
 				}
 			]
 		}
 	],
-	"totalNum":917,
+	"totalNum":368,
 	"isSuccess":true
 }
 ```
@@ -1540,11 +1540,11 @@ timeType|int|1：上午 | 2：下午 | 3：晚上|true
 **Request-example:**
 ```
 {
-	"id":675,
-	"startTime":"2018-09-11 10:30:53",
-	"endTime":"2018-09-11 10:30:53",
-	"num":502,
-	"timeType":385
+	"id":629,
+	"startTime":"2018-09-11 15:59:45",
+	"endTime":"2018-09-11 15:59:45",
+	"num":515,
+	"timeType":239
 }
 ```
 **Response-fields:**
@@ -1567,17 +1567,17 @@ isSuccess|boolean|是否成功
 **Response-example:**
 ```
 {
-	"code":619,
+	"code":721,
 	"message":"success",
 	"data":{
-		"id":549,
-		"startTime":"2018-09-11 10:30:53",
-		"endTime":"2018-09-11 10:30:53",
-		"timeType":840,
-		"num":26,
+		"id":815,
+		"startTime":"2018-09-11 15:59:45",
+		"endTime":"2018-09-11 15:59:45",
+		"timeType":854,
+		"num":620,
 		"hasBespeak":true
 	},
-	"totalNum":901,
+	"totalNum":96,
 	"isSuccess":true
 }
 ```
@@ -1604,11 +1604,11 @@ timeType|int|1：上午 | 2：下午 | 3：晚上|true
 **Request-example:**
 ```
 {
-	"id":662,
-	"startTime":"2018-09-11 10:30:53",
-	"endTime":"2018-09-11 10:30:53",
-	"num":114,
-	"timeType":966
+	"id":943,
+	"startTime":"2018-09-11 15:59:45",
+	"endTime":"2018-09-11 15:59:45",
+	"num":941,
+	"timeType":374
 }
 ```
 **Response-fields:**
@@ -1625,12 +1625,12 @@ isSuccess|boolean|是否成功
 **Response-example:**
 ```
 {
-	"code":570,
+	"code":762,
 	"message":"success",
 	"data":{
 		
 	},
-	"totalNum":723,
+	"totalNum":973,
 	"isSuccess":true
 }
 ```
@@ -1657,11 +1657,11 @@ timeType|int|1：上午 | 2：下午 | 3：晚上|true
 **Request-example:**
 ```
 {
-	"id":569,
-	"startTime":"2018-09-11 10:30:53",
-	"endTime":"2018-09-11 10:30:53",
-	"num":537,
-	"timeType":591
+	"id":735,
+	"startTime":"2018-09-11 15:59:45",
+	"endTime":"2018-09-11 15:59:45",
+	"num":938,
+	"timeType":497
 }
 ```
 **Response-fields:**
@@ -1678,12 +1678,12 @@ isSuccess|boolean|是否成功
 **Response-example:**
 ```
 {
-	"code":223,
+	"code":470,
 	"message":"success",
 	"data":{
 		
 	},
-	"totalNum":909,
+	"totalNum":308,
 	"isSuccess":true
 }
 ```
@@ -1710,11 +1710,11 @@ timeType|int|1：上午 | 2：下午 | 3：晚上|true
 **Request-example:**
 ```
 {
-	"id":931,
-	"startTime":"2018-09-11 10:30:53",
-	"endTime":"2018-09-11 10:30:53",
-	"num":355,
-	"timeType":302
+	"id":239,
+	"startTime":"2018-09-11 15:59:45",
+	"endTime":"2018-09-11 15:59:45",
+	"num":670,
+	"timeType":292
 }
 ```
 **Response-fields:**
@@ -1731,12 +1731,12 @@ isSuccess|boolean|是否成功
 **Response-example:**
 ```
 {
-	"code":622,
+	"code":462,
 	"message":"success",
 	"data":{
 		
 	},
-	"totalNum":751,
+	"totalNum":55,
 	"isSuccess":true
 }
 ```
@@ -1759,7 +1759,7 @@ doctorId|int|医生id|true
 **Request-example:**
 ```
 {
-	"doctorId":103
+	"doctorId":754
 }
 ```
 **Response-fields:**
@@ -1782,19 +1782,19 @@ isSuccess|boolean|是否成功
 **Response-example:**
 ```
 {
-	"code":479,
+	"code":328,
 	"message":"success",
 	"data":[
 		{
-			"id":768,
-			"startTime":"2018-09-11 10:30:53",
-			"endTime":"2018-09-11 10:30:53",
-			"timeType":33,
-			"num":672,
+			"id":273,
+			"startTime":"2018-09-11 15:59:45",
+			"endTime":"2018-09-11 15:59:45",
+			"timeType":850,
+			"num":553,
 			"hasBespeak":true
 		}
 	],
-	"totalNum":177,
+	"totalNum":962,
 	"isSuccess":true
 }
 ```
@@ -1831,13 +1831,13 @@ isSuccess|boolean|是否成功
 **Response-example:**
 ```
 {
-	"code":381,
+	"code":236,
 	"message":"success",
 	"data":{
-		"id":982,
-		"technicalTitle":"040k12"
+		"id":605,
+		"technicalTitle":"9dega4"
 	},
-	"totalNum":861,
+	"totalNum":388,
 	"isSuccess":true
 }
 ```
@@ -1879,23 +1879,23 @@ idPhotoCon|string|个人证件照反面|false
 **Request-example:**
 ```
 {
-	"mobile":"15786695835",
-	"password":"awysgs",
-	"validCode":"26116",
-	"type":462,
-	"name":"胤祥.李",
-	"idCard":"al8leo",
-	"provinceId":139,
-	"cityId":763,
-	"hospitalId":681,
-	"hospitalDepartId":490,
-	"technicalTitleId":660,
-	"descr":"50escj",
-	"qualificationCertificateUrl":"www.xn---xn--btv-929mx08m.io",
-	"titleCertificateUrl":"www.xn---xn--btv-929mx08m.io",
-	"workCertificateUrl":"www.xn---xn--btv-929mx08m.io",
-	"idPhotoFace":"ck6ibe",
-	"idPhotoCon":"qyboh8"
+	"mobile":"17766843614",
+	"password":"36foeu",
+	"validCode":"38289",
+	"type":966,
+	"name":"浩.白",
+	"idCard":"7byt8a",
+	"provinceId":614,
+	"cityId":261,
+	"hospitalId":705,
+	"hospitalDepartId":660,
+	"technicalTitleId":384,
+	"descr":"sk94cr",
+	"qualificationCertificateUrl":"www.xn---xn--uf4a-pv4qs17d.org",
+	"titleCertificateUrl":"www.xn---xn--uf4a-pv4qs17d.org",
+	"workCertificateUrl":"www.xn---xn--uf4a-pv4qs17d.org",
+	"idPhotoFace":"vt7a5c",
+	"idPhotoCon":"9aimum"
 }
 ```
 **Response-fields:**
@@ -1912,12 +1912,12 @@ isSuccess|boolean|是否成功
 **Response-example:**
 ```
 {
-	"code":253,
+	"code":17,
 	"message":"success",
 	"data":{
 		
 	},
-	"totalNum":260,
+	"totalNum":705,
 	"isSuccess":true
 }
 ```
@@ -1956,23 +1956,23 @@ idPhotoCon|string|个人证件照反面|false
 **Request-example:**
 ```
 {
-	"mobile":"15786695835",
-	"password":"8wccil",
-	"validCode":"26116",
-	"type":994,
-	"name":"胤祥.李",
-	"idCard":"nk5ztn",
-	"provinceId":741,
-	"cityId":193,
-	"hospitalId":169,
-	"hospitalDepartId":706,
-	"technicalTitleId":341,
-	"descr":"5t7fsj",
-	"qualificationCertificateUrl":"www.xn---xn--btv-929mx08m.io",
-	"titleCertificateUrl":"www.xn---xn--btv-929mx08m.io",
-	"workCertificateUrl":"www.xn---xn--btv-929mx08m.io",
-	"idPhotoFace":"dti33g",
-	"idPhotoCon":"ldo3aw"
+	"mobile":"17766843614",
+	"password":"pk5rbw",
+	"validCode":"38289",
+	"type":273,
+	"name":"浩.白",
+	"idCard":"kimc6g",
+	"provinceId":810,
+	"cityId":764,
+	"hospitalId":801,
+	"hospitalDepartId":933,
+	"technicalTitleId":684,
+	"descr":"9wuzbo",
+	"qualificationCertificateUrl":"www.xn---xn--uf4a-pv4qs17d.org",
+	"titleCertificateUrl":"www.xn---xn--uf4a-pv4qs17d.org",
+	"workCertificateUrl":"www.xn---xn--uf4a-pv4qs17d.org",
+	"idPhotoFace":"xhgskg",
+	"idPhotoCon":"2waory"
 }
 ```
 **Response-fields:**
@@ -1989,12 +1989,12 @@ isSuccess|boolean|是否成功
 **Response-example:**
 ```
 {
-	"code":518,
+	"code":559,
 	"message":"success",
 	"data":{
 		
 	},
-	"totalNum":186,
+	"totalNum":20,
 	"isSuccess":true
 }
 ```
@@ -2019,9 +2019,9 @@ deviceId|string|设备id|true
 **Request-example:**
 ```
 {
-	"mobile":"15786695835",
-	"password":"bk4ag6",
-	"deviceId":"m8wh6f"
+	"mobile":"17766843614",
+	"password":"8hd2u5",
+	"deviceId":"das67e"
 }
 ```
 **Response-fields:**
@@ -2040,13 +2040,13 @@ isSuccess|boolean|是否成功
 **Response-example:**
 ```
 {
-	"code":755,
+	"code":761,
 	"message":"success",
 	"data":{
-		"userId":78,
-		"token":"zir9zg"
+		"userId":5,
+		"token":"w3ralm"
 	},
-	"totalNum":227,
+	"totalNum":893,
 	"isSuccess":true
 }
 ```
@@ -2070,8 +2070,8 @@ type|int|类型（1：注册时发送验证码，找回密码发送验证码）|
 **Request-example:**
 ```
 {
-	"mobile":"15786695835",
-	"type":739
+	"mobile":"17766843614",
+	"type":443
 }
 ```
 **Response-fields:**
@@ -2088,12 +2088,12 @@ isSuccess|boolean|是否成功
 **Response-example:**
 ```
 {
-	"code":847,
+	"code":919,
 	"message":"success",
 	"data":{
 		
 	},
-	"totalNum":281,
+	"totalNum":118,
 	"isSuccess":true
 }
 ```
@@ -2117,8 +2117,8 @@ validCode|string|校验码|true
 **Request-example:**
 ```
 {
-	"mobile":"15786695835",
-	"validCode":"26116"
+	"mobile":"17766843614",
+	"validCode":"38289"
 }
 ```
 **Response-fields:**
@@ -2135,12 +2135,12 @@ isSuccess|boolean|是否成功
 **Response-example:**
 ```
 {
-	"code":265,
+	"code":39,
 	"message":"success",
 	"data":{
 		
 	},
-	"totalNum":109,
+	"totalNum":493,
 	"isSuccess":true
 }
 ```
@@ -2196,39 +2196,39 @@ isSuccess|boolean|是否成功
 **Response-example:**
 ```
 {
-	"code":571,
+	"code":617,
 	"message":"success",
 	"data":{
-		"userName":"胤祥.李",
-		"headPhoto":"4zwn4s",
-		"sex":154,
-		"age":61,
-		"mobile":"15786695835",
-		"sexDesc":"yy1fou",
+		"userName":"浩.白",
+		"headPhoto":"0ryge5",
+		"sex":503,
+		"age":16,
+		"mobile":"17766843614",
+		"sexDesc":"eu8nsg",
 		"hospital":{
-			"id":733,
-			"name":"胤祥.李",
-			"levelName":"胤祥.李"
+			"id":298,
+			"name":"浩.白",
+			"levelName":"浩.白"
 		},
 		"hospitalDepart":{
-			"id":360,
-			"departName":"胤祥.李"
+			"id":973,
+			"departName":"浩.白"
 		},
 		"technicaltitle":{
-			"id":596,
-			"technicalTitle":"aqu2o1"
+			"id":615,
+			"technicalTitle":"3jpt05"
 		},
-		"descr":"c1x2qg",
-		"consultNum":367,
-		"praiseRate":"opygdl",
+		"descr":"ara1gm",
+		"consultNum":926,
+		"praiseRate":"62zckz",
 		"consultFeeSetting":{
-			"basicRate":"z0cy55",
-			"additionalRate":"kl4qb7",
-			"basicTime":676,
-			"additionalTime":924
+			"basicRate":"3vx23q",
+			"additionalRate":"37csck",
+			"basicTime":364,
+			"additionalTime":559
 		}
 	},
-	"totalNum":23,
+	"totalNum":547,
 	"isSuccess":true
 }
 ```
@@ -2260,10 +2260,10 @@ isSuccess|boolean|是否成功
 **Response-example:**
 ```
 {
-	"code":116,
+	"code":381,
 	"message":"success",
-	"data":"o0lz7j",
-	"totalNum":104,
+	"data":"8sd8po",
+	"totalNum":3,
 	"isSuccess":true
 }
 ```
@@ -2286,7 +2286,7 @@ doctorId|string|加密后的医生id|true
 **Request-example:**
 ```
 {
-	"doctorId":"7qfsmc"
+	"doctorId":"jmyqso"
 }
 ```
 **Response-fields:**
@@ -2303,12 +2303,12 @@ isSuccess|boolean|是否成功
 **Response-example:**
 ```
 {
-	"code":895,
+	"code":229,
 	"message":"success",
 	"data":{
 		
 	},
-	"totalNum":432,
+	"totalNum":53,
 	"isSuccess":true
 }
 ```
@@ -2332,8 +2332,8 @@ newPassword|string|新密码|true
 **Request-example:**
 ```
 {
-	"oldPassword":"94pdci",
-	"newPassword":"i7hub8"
+	"oldPassword":"jzjlm6",
+	"newPassword":"zyq23k"
 }
 ```
 **Response-fields:**
@@ -2350,12 +2350,12 @@ isSuccess|boolean|是否成功
 **Response-example:**
 ```
 {
-	"code":78,
+	"code":525,
 	"message":"success",
 	"data":{
 		
 	},
-	"totalNum":905,
+	"totalNum":682,
 	"isSuccess":true
 }
 ```
@@ -2381,10 +2381,10 @@ userType|int|用户类型(1：医生  2：app用户）|false
 **Request-example:**
 ```
 {
-	"hospitalDepartId":804,
-	"keyWord":"qsdyf3",
-	"isConcerned":706,
-	"userType":884
+	"hospitalDepartId":179,
+	"keyWord":"jxycyg",
+	"isConcerned":967,
+	"userType":467
 }
 ```
 **Response-fields:**
@@ -2425,41 +2425,41 @@ isSuccess|boolean|是否成功
 **Response-example:**
 ```
 {
-	"code":951,
+	"code":42,
 	"message":"success",
 	"data":[
 		{
-			"userName":"胤祥.李",
-			"headPhoto":"ipo003",
-			"sex":510,
-			"age":61,
-			"mobile":"15786695835",
-			"sexDesc":"g9n6tb",
+			"userName":"浩.白",
+			"headPhoto":"zas8h5",
+			"sex":751,
+			"age":16,
+			"mobile":"17766843614",
+			"sexDesc":"ucc99z",
 			"hospital":{
-				"id":226,
-				"name":"胤祥.李",
-				"levelName":"胤祥.李"
+				"id":103,
+				"name":"浩.白",
+				"levelName":"浩.白"
 			},
 			"hospitalDepart":{
-				"id":309,
-				"departName":"胤祥.李"
+				"id":190,
+				"departName":"浩.白"
 			},
 			"technicaltitle":{
-				"id":316,
-				"technicalTitle":"ludvdw"
+				"id":163,
+				"technicalTitle":"3d6ert"
 			},
-			"descr":"54cpzs",
-			"consultNum":533,
-			"praiseRate":"cdfhnp",
+			"descr":"n3i28p",
+			"consultNum":585,
+			"praiseRate":"5spjqz",
 			"consultFeeSetting":{
-				"basicRate":"esyg12",
-				"additionalRate":"ug7ugu",
-				"basicTime":181,
-				"additionalTime":325
+				"basicRate":"tlyak3",
+				"additionalRate":"lc50ae",
+				"basicTime":322,
+				"additionalTime":538
 			}
 		}
 	],
-	"totalNum":230,
+	"totalNum":836,
 	"isSuccess":true
 }
 ```
@@ -2498,15 +2498,15 @@ isSuccess|boolean|是否成功
 **Response-example:**
 ```
 {
-	"code":103,
+	"code":801,
 	"message":"success",
 	"data":{
-		"versionName":"胤祥.李",
-		"versionNum":"j52che",
-		"linkUrl":"www.xn---xn--btv-929mx08m.io",
-		"descr":"g2flwy"
+		"versionName":"浩.白",
+		"versionNum":"wtfacn",
+		"linkUrl":"www.xn---xn--uf4a-pv4qs17d.org",
+		"descr":"1grrct"
 	},
-	"totalNum":961,
+	"totalNum":178,
 	"isSuccess":true
 }
 ```
